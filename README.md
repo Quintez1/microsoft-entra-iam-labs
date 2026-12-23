@@ -22,7 +22,7 @@ Hands-on Microsoft Entra ID administration in a dedicated learning tenant. This 
 
 ## Portfolio scope and responsible disclosure
 
-The activity follows Module 01 — Users from The IAM Lab IAM Analyst curriculum. The source guide is not redistributed. Quintez performed the portal tasks in a learning tenant; the repository write-up and evidence sanitization were prepared with AI assistance from the supplied lab materials, conversation and screenshots. The customized dataset, troubleshooting and final offboarding decision are identified separately from guided tasks.
+The source guide is not redistributed. Quintez performed the portal tasks in a learning tenant; the repository write-up and evidence sanitization were prepared with AI assistance from the supplied lab materials, conversation and screenshots. The customized dataset, troubleshooting and final offboarding decision are identified separately from guided tasks.
 
 All included screenshots are raster derivatives of actual lab evidence, cropped and/or irreversibly masked. Real administrative account identifiers, full UPNs, tenant domains, object and request IDs, employee ID fields and IP addresses are excluded or masked. Fictional test display names and synthetic register IDs are retained to connect the scenarios. No raw screenshots, password values, credential-bearing upload CSVs or tenant exports are included. The results describe the captured state on December 22, 2026, not a live tenant assessment.
 
