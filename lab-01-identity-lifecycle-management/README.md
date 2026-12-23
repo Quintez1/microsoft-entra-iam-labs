@@ -8,7 +8,7 @@
 
 ## Objective
 
-Practice managing identities through the joiner, mover and leaver lifecycle using the Microsoft Entra admin experience. Validate actions with profile properties, sign-in logs, audit logs and the deleted-users recovery view rather than relying solely on portal notifications.
+My objective was to practice managing identities through the joiner, mover and leaver lifecycle in Microsoft Entra ID. I validated my actions using profile properties, sign-in logs, audit logs, and the deleted-users recovery view rather than relying solely on portal notifications.
 
 ## Environment and scope
 
@@ -31,23 +31,23 @@ Practice managing identities through the joiner, mover and leaver lifecycle usin
 
 ## Part A — Prepare the directory
 
-Confirmed directory security defaults, selected a US-oriented fictional organizational dataset, and maintained a user register. The administrative identity is excluded from the register and its identifiers are redacted from screenshots.
+I confirmed directory security defaults, selected a US-oriented fictional organizational dataset, and maintained my user register. The administrative identity is excluded from the register and its identifiers are redacted from screenshots.
 
 ![Security defaults enabled](evidence/part-a/01-security-defaults.png)
 
 ## Part B — Provision identities
 
-Created Felicia Dennis (Finance), Freddy Diaz (Finance), Sally Davis (Sales), Henry Dukes (HR), and India Douglas (IT) manually. Set Freddy's manager to Felicia. The contractor, Caleb Dawson, was created using a CSV after four failed bulk operations. The error concerned the usageLocation property; omitting that optional field permitted creation, and the location was subsequently set in the portal.
+I created Felicia Dennis (Finance), Freddy Diaz (Finance), Sally Davis (Sales), Henry Dukes (HR), and India Douglas (IT) manually. I set Freddy's manager to Felicia and created the contractor, Caleb Dawson, using a CSV after four failed bulk operations. I identified the usageLocation error, removed the optional value to complete provisioning, and subsequently assigned the location in the portal.
 
 ![Directory inventory showing seven users](evidence/part-b/02-user-inventory.png)
 
-See the [register](reports/user-register.csv) for the documented roster and [troubleshooting report](reports/troubleshooting.md) for the failed operations, workaround and evidence limitations.
+See my [register](reports/user-register.csv) for the documented roster and [troubleshooting report](reports/troubleshooting.md) for the failed operations, workaround and evidence limitations.
 
 ## Part C — Manage changes and credentials
 
-1. Tested first sign-ins for Felicia and Henry. Initial interruptions (50055) were followed by successful sign-ins (0).
-2. Promoted Freddy from Finance Analyst to Senior Finance Analyst. The modified-properties audit records the old and new titles; the original identity was retained.
-3. Performed an administrative password reset for Henry. Sign-in logs record errors 50133 and 50126, interruption 50055, and subsequent success. The exact credential entered in the failed attempt is not captured.
+1. I tested first sign-ins for Felicia and Henry. Initial interruptions (50055) were followed by successful sign-ins (0).
+2. I promoted Freddy from Finance Analyst to Senior Finance Analyst. The modified-properties audit records the old and new titles; the original identity was retained.
+3. I performed an administrative password reset for Henry. Sign-in logs record errors 50133 and 50126, interruption 50055, and subsequent success. The exact credential entered in the failed attempt is not captured.
 
 ![Promotion audit](evidence/part-c/02-promotion-audit.png)
 
@@ -55,7 +55,7 @@ See the [register](reports/user-register.csv) for the documented roster and [tro
 
 ## Part D — Offboard and recover an identity
 
-Caleb first authenticated successfully. Disabled the account, revoked sessions, and attempted to sign in again. The sign-in attempt failed with code 50057 (disabled account). Soft-deleted the user and verified the deleted-users view, then restored the identity. The final profile shows account enabled = No; the original and restored object IDs matched in the private evidence.
+I confirmed Caleb could authenticate successfully before offboarding. I disabled the account, revoked sessions, and attempted to sign in again. The attempt failed with code 50057 (disabled account). I soft-deleted the user, verified the deleted-users view, and restored the identity. The final profile shows account enabled = No; the original and restored object IDs matched in the private evidence.
 
 ![Contractor denied sign-in after offboarding](evidence/part-d/04-denied-sign-in.png)
 
@@ -63,7 +63,7 @@ Caleb first authenticated successfully. Disabled the account, revoked sessions, 
 
 ![Restored contractor remains disabled](evidence/part-d/07-restored-disabled.png)
 
-**Final disposition:** restored but disabled. Re-enabling the contractor and post-reactivation authentication were not performed; this differs from the original lab. Session revocation is not evidence that every application session or outstanding access token immediately terminated.
+**Final disposition:** restored but disabled. I deliberately left the recovered contractor disabled and did not perform a post-reactivation sign-in test. Session revocation is not evidence that every application session or outstanding access token immediately terminated.
 
 ## Documentation and verification
 
@@ -74,6 +74,6 @@ Caleb first authenticated successfully. Disabled the account, revoked sessions, 
 - [Security findings and recommended next steps](reports/security-findings.md)
 - [Guided vs. independently adapted work and deviations](reports/deviations.md)
 
-## Acknowledgment
+## Key takeaways
 
-Based on The IAM Lab IAM Analyst curriculum, Module 01 — Users. Screenshots are sanitized derivatives of the learner's own captures. The portfolio narrative is an AI-assisted reconstruction from the actual evidence and supplied conversation; where verification is incomplete, that is stated.
+I learned to verify the outcome of provisioning operations rather than assuming a successful submission meant a user was created. I also learned to separate identity recovery from the decision to restore access, and to use audit and sign-in records to validate administrative actions. My evidence is limited to the tests and screenshots captured during the lab.

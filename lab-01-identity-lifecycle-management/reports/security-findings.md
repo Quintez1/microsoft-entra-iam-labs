@@ -1,8 +1,8 @@
 # Security findings
 
-These are observations in a Free learning tenant, not a production security audit. Recommendations are prospective and have not been implemented unless stated.
+These are my observations from a Free learning tenant, not a production security audit. My recommendations are prospective; I have not implemented them unless stated.
 
-| ID | Observation | Security significance | Recommended follow-up |
+| ID | My observation | Security significance | My recommended follow-up |
 | --- | --- | --- | --- |
 | S01 | Security defaults enabled ([evidence](../evidence/part-a/01-security-defaults.png)) | Baseline identity protection configured; does not demonstrate MFA for every account | Verify registration, authentication details and exceptions for individual users |
 | S02 | Administrative password reset audited ([evidence](../evidence/part-c/03-password-reset-audit.png)) | Credential recovery action traceable | Verify identity before reset; deliver temporary credentials securely; verify subsequent access |
@@ -16,8 +16,8 @@ These are observations in a Free learning tenant, not a production security audi
 
 ## Evidence-handling controls
 
-The public package contains no passwords, recovery codes, tokens, raw exports, original screenshots, live tenant domains, full UPNs, request IDs, object IDs, or IP addresses. Screenshot identifiers were removed by opaque raster masks or cropping; screenshot metadata was stripped. Synthetic display names and synthetic IDs in the register are retained intentionally. This repository provides no live access to the lab.
+My portfolio contains no passwords, recovery codes, tokens, raw exports, original screenshots, live tenant domains, full UPNs, request IDs, object IDs, or IP addresses. Screenshot identifiers were removed by opaque raster masks or cropping; screenshot metadata was stripped. I use synthetic display names and register IDs to connect my scenarios without exposing real account identifiers. This repository provides no live access to the lab.
 
 ## Residual limitations
 
-The available evidence does not prove MFA completion per user, exhaustive entitlement removal, termination of every existing app session, administrator least privilege, or post-restoration authentication. Contractor remains disabled. These are future validation areas rather than demonstrated vulnerabilities or claims of production compliance.
+My evidence does not prove MFA completion per user, exhaustive entitlement removal, termination of every existing app session, administrator least privilege, or post-restoration authentication. I left the contractor disabled. These are future validation areas rather than demonstrated vulnerabilities or claims of production compliance.

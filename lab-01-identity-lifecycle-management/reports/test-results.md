@@ -2,11 +2,11 @@
 
 **Executed:** December 22, 2026 | **Scope:** Microsoft Entra ID learning tenant.
 
-These are evidence-linked manual validation results, not automated test output. Pass means the stated observable check was satisfied. Partial means the available evidence does not establish every aspect of the check. Not run means the action was not performed or no execution was established. Dates/times below follow the local portal display; precise seconds are taken from the original captures when visible.
+I performed manual validation in my lab and linked the available evidence to each result. These are not automated test outputs. Pass means the stated observable check was satisfied. Partial means the available evidence does not establish every aspect of the check. Not run means the action was not performed or no execution was established. Dates/times below follow the local portal display; precise seconds are taken from the original captures when visible.
 
 ## Part A — Baseline
 
-| ID | Check | Observed | Result | Evidence |
+| ID | Check | My observations | Result | Evidence |
 | --- | --- | --- | --- | --- |
 | A01 | Verify security defaults | Enabled; portal says organization is using them | Pass | [A01](../evidence/part-a/01-security-defaults.png) |
 | A02 | Verify test-user MFA registration and challenge | No per-user MFA details captured in this package | Partial | Security defaults alone do not prove individual MFA |
@@ -14,7 +14,7 @@ These are evidence-linked manual validation results, not automated test output. 
 
 ## Part B — Provisioning
 
-| ID | Check | Observed | Result | Evidence |
+| ID | Check | My observations | Result | Evidence |
 | --- | --- | --- | --- | --- |
 | B01 | Verify directory inventory | Seven member users including administrator; six named lab identities | Pass | [B02](../evidence/part-b/02-user-inventory.png) |
 | B02 | Bulk-create contractor on initial attempts | Four Create Users runs failed; usageLocation error reported | Fail (initial attempts) | [B01](../evidence/part-b/01-bulk-operation-failures.png), [report](troubleshooting.md) |
@@ -24,7 +24,7 @@ These are evidence-linked manual validation results, not automated test output. 
 
 ## Part C — Identity management
 
-| ID | Check | Observed | Result | Evidence |
+| ID | Check | My observations | Result | Evidence |
 | --- | --- | --- | --- | --- |
 | C01 | Employee first sign-in | Felicia and Henry: code 50055 interrupted, then code 0 success | Pass for two users | [C01](../evidence/part-c/01-initial-sign-ins.png) |
 | C02 | Change Freddy's title | JobTitle Finance Analyst → Senior Finance Analyst | Pass | [C02](../evidence/part-c/02-promotion-audit.png) |
@@ -35,7 +35,7 @@ These are evidence-linked manual validation results, not automated test output. 
 
 ## Part D — Offboarding and recovery
 
-| ID | Check | Observed | Result | Evidence |
+| ID | Check | My observations | Result | Evidence |
 | --- | --- | --- | --- | --- |
 | D01 | Establish working contractor account | Successful sign-ins at 6:59:10 and 6:59:11 PM | Pass | [D01](../evidence/part-d/01-contractor-baseline.png), [D04](../evidence/part-d/04-denied-sign-in.png) |
 | D02 | Disable contractor | 7:07:05 PM, AccountEnabled true → false | Pass | [D02](../evidence/part-d/02-account-disabled.png), [D06](../evidence/part-d/06-offboarding-audit.png) |
@@ -45,7 +45,7 @@ These are evidence-linked manual validation results, not automated test output. 
 | D06 | Restore contractor | 7:26:35 PM Success; profile restored and disabled | Pass | [D06](../evidence/part-d/06-offboarding-audit.png), [D07](../evidence/part-d/07-restored-disabled.png) |
 | D07 | Compare restored Object ID with baseline | Same ID observed by reviewing original screenshots; IDs now masked | Pass in private evidence; public comparison not independently reproducible | [D01](../evidence/part-d/01-contractor-baseline.png), [D07](../evidence/part-d/07-restored-disabled.png) |
 | D08 | Confirm restored account remains disabled | Account enabled = No | Pass (adapted end state) | [D07](../evidence/part-d/07-restored-disabled.png) |
-| D09 | Re-enable restored contractor and retest | Intentionally omitted | Not run (guide deviation) | [Deviations](deviations.md) |
+| D09 | Re-enable restored contractor and retest | Intentionally omitted | Not run (intentional deviation) | [Deviations](deviations.md) |
 | D10 | Validate termination of every existing application session | No app-level session or token lifetime test captured | Not run | [Security findings](security-findings.md) |
 
-No overall all-tests-passed claim is made. Account settings and logs are point-in-time evidence.
+I do not claim that every test passed. The account settings and logs reflect the state I observed during the lab.

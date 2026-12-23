@@ -1,13 +1,13 @@
 # Evidence index
 
-The following 15 PNGs were derived from actual screenshots submitted during the lab. They were resized as needed, cropped to relevant portal content, irreversibly masked with solid black pixels where needed, and re-encoded as flattened PNGs with metadata stripped. No content was fabricated, repainted or generated. Original screenshots remain private. Synthetic display names are intentionally visible, while live account identifiers and network data are not.
+I included 15 sanitized PNGs derived from my actual lab screenshots. They were resized as needed, cropped to relevant portal content, irreversibly masked with solid black pixels where needed, and re-encoded as flattened PNGs with metadata stripped. No content was fabricated, repainted or generated. Original screenshots remain private. I retained the fictional display names to make my scenarios readable while keeping live account identifiers and network data private.
 
-All captured portal activity is dated December 22, 2026 local time, even where original attachment filenames use December 23 UTC. The source attachment names below are provenance references only, not links to the originals.
+All captured portal activity is dated December 22, 2026 local time, even where original attachment filenames use December 23 UTC. I list the original capture filenames below for provenance, not as links to the private originals.
 
 | Evidence | Actual source attachment | What it establishes / limitation |
 | --- | --- | --- |
 | [A01 — Security defaults](part-a/01-security-defaults.png) | image(10).webp | Enabled control; not individual MFA evidence |
-| [B01 — Failed bulk operations](part-b/01-bulk-operation-failures.png) | image(20261222-205444).webp | Four failed runs; specific error supplied separately in conversation |
+| [B01 — Failed bulk operations](part-b/01-bulk-operation-failures.png) | image(20261222-205444).webp | Four failed runs; specific error recorded in my troubleshooting report |
 | [B02 — User inventory](part-b/02-user-inventory.png) | image(20261222-205844).webp | Seven members; administrator row and UPN column masked |
 | [B03 — Manager and job profile](part-b/03-manager-and-job-profile.png) | Screenshot 2026-12-22 170200.webp | Freddy baseline Finance Analyst, manager Felicia; employee ID masked |
 | [C01 — First sign-ins](part-c/01-initial-sign-ins.png) | image(20261222-215516).webp | Felicia and Henry interrupted then successful; request IDs masked and IP column cropped |
@@ -22,4 +22,4 @@ All captured portal activity is dated December 22, 2026 local time, even where o
 | [D06 — Offboarding audit](part-d/06-offboarding-audit.png) | image(20261223-003011).webp | Ordered disable, token-validity update, delete, restore operations; actors/targets cropped |
 | [D07 — Restored disabled](part-d/07-restored-disabled.png) | image(20261223-002753).webp | Restored contractor, retained job attributes, US location and Account enabled = No; identifiers masked |
 
-The images are selected evidence, not a full chronological log. The [test matrix](../reports/test-results.md) explains what each test establishes and what it does not.
+I included selected evidence rather than a full chronological log. My [test matrix](../reports/test-results.md) explains what each test establishes and what it does not.

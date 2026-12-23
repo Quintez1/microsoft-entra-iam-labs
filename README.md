@@ -2,7 +2,7 @@
 
 **Quintez Pearson | Identity and Access Management portfolio**
 
-Hands-on Microsoft Entra ID administration in a dedicated learning tenant. This repository documents a guided identity lifecycle exercise, the decisions made while adapting it, observed test outcomes, and troubleshooting performed during execution. It does not represent a production engagement or an independently designed IAM deployment.
+I use this repository to document my hands-on experience administering Microsoft Entra ID in a dedicated lab tenant. My focus is identity lifecycle management, including user provisioning, credential recovery, access revocation, and troubleshooting. This is a guided lab that I adapted to practice IAM operations, not a production deployment.
 
 ## Labs
 
@@ -22,10 +22,10 @@ Hands-on Microsoft Entra ID administration in a dedicated learning tenant. This 
 
 ## Portfolio scope and responsible disclosure
 
-The source guide is not redistributed. Quintez performed the portal tasks in a learning tenant; the repository write-up and evidence sanitization were prepared with AI assistance from the supplied lab materials, conversation and screenshots. The customized dataset, troubleshooting and final offboarding decision are identified separately from guided tasks.
+I configured and tested the identities in my lab tenant. I customized the user dataset, investigated provisioning failures, and made an intentional decision to leave the recovered contractor disabled. I distinguish those decisions from the guided administrative tasks in my lab report.
 
-All included screenshots are raster derivatives of actual lab evidence, cropped and/or irreversibly masked. Real administrative account identifiers, full UPNs, tenant domains, object and request IDs, employee ID fields and IP addresses are excluded or masked. Fictional test display names and synthetic register IDs are retained to connect the scenarios. No raw screenshots, password values, credential-bearing upload CSVs or tenant exports are included. The results describe the captured state on December 22, 2026, not a live tenant assessment.
+The screenshots in my repository show actual lab activity. They are cropped and/or irreversibly masked to protect sensitive information. Real administrative account identifiers, full UPNs, tenant domains, object and request IDs, employee ID fields and IP addresses are excluded or masked. Fictional test display names and synthetic register IDs are retained to connect the scenarios. No raw screenshots, password values, credential-bearing upload CSVs or tenant exports are included. My results reflect the state I observed on December 22, 2026, not a live tenant assessment.
 
 ## Repository use
 
-This is a documentation portfolio, not deployable infrastructure or a runnable automation project. Open the lab README to follow the scenarios and the reports for their limitations. Before any public upload, review the redacted evidence and confirm your right to share it. This package has not been published.
+I maintain this as a technical documentation portfolio rather than deployable infrastructure or a runnable automation project. The lab README explains my workflow; the reports record results, evidence limits, and lessons learned.
