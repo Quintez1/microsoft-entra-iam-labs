@@ -13,8 +13,6 @@ Status: Failed
 FailureReason: Invalid value specified for property 'usageLocation' of resource 'User'.
 ```
 
-This is a text transcription, not an attached raw log.
-
 ## Investigation and resolution
 
 1. Checked bulk-operation results rather than treating upload acceptance as completion.
