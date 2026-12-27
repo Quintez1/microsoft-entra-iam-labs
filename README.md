@@ -4,7 +4,7 @@
 
 I use this repository to document my hands-on experience designing, implementing, administering, and troubleshooting identity and access management solutions in a dedicated Microsoft Entra ID lab tenant.
 
-My focus includes identity lifecycle management, security group administration, dynamic membership automation, access governance, identity security, and operational validation.
+My focus includes identity lifecycle management, security group administration, dynamic membership automation, role-based access control (RBAC), delegated administration, least privilege, identity governance, security troubleshooting, and operational validation.
 
 ## Labs
 
@@ -12,6 +12,7 @@ My focus includes identity lifecycle management, security group administration, 
 |---|---|---|
 | [Lab 01 — Identity Lifecycle Management](./lab-01-identity-lifecycle-management) | User provisioning, credential recovery, offboarding, and identity recovery | Executed with documented deviations |
 | [Lab 02 — Security Group Management and Dynamic Membership Automation](https://github.com/Quintez1/entra-id-lab02-security-group-management) | Assigned and dynamic security groups, P2 licensing, automated membership changes, validation, and rollback | Membership lifecycle verified; application access not tested |
+| [Lab 03 — Administrative Units & Scoped RBAC](https://github.com/Quintez1/lab-03-entra-admin-units-rbac) | Administrative units, scoped delegation, least privilege, MFA validation, audit investigation, and RBAC troubleshooting | Delegation validated; contractor offboarding preserved |
 
 ## Project structure
 
