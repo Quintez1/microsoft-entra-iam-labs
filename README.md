@@ -1,4 +1,4 @@
-# Microsoft Entra ID — IAM Labs
+# Lab 1: Microsoft Entra ID
 
 **Quintez Pearson | Identity and Access Management portfolio**
 
