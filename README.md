@@ -1,14 +1,17 @@
-# Lab 1: Microsoft Entra ID
+# Microsoft Entra ID — IAM Engineering Portfolio
 
 **Quintez Pearson | Identity and Access Management portfolio**
 
-I use this repository to document my hands-on experience administering Microsoft Entra ID in a dedicated lab tenant. My focus is identity lifecycle management, including user provisioning, credential recovery, access revocation, and troubleshooting. This is a guided lab that I adapted to practice IAM operations, not a production deployment.
+I use this repository to document my hands-on experience designing, implementing, administering, and troubleshooting identity and access management solutions in a dedicated Microsoft Entra ID lab tenant.
+
+My focus includes identity lifecycle management, security group administration, dynamic membership automation, access governance, identity security, and operational validation.
 
 ## Labs
 
 | Lab | Scope | Status |
-| --- | --- | --- |
-| [Lab 01 — Identity Lifecycle Management](lab-01-identity-lifecycle-management/README.md) | User administration fundamentals; provisioning, identity changes, credential recovery, offboarding and recovery | Executed with documented deviations; contractor restored and left disabled |
+|---|---|---|
+| [Lab 01 — Identity Lifecycle Management](./lab-01-identity-lifecycle-management) | User provisioning, credential recovery, offboarding, and identity recovery | Executed with documented deviations |
+| [Lab 02 — Security Group Management and Dynamic Membership Automation](https://github.com/Quintez1/entra-id-lab02-security-group-management) | Assigned and dynamic security groups, P2 licensing, automated membership changes, validation, and rollback | Membership lifecycle verified; application access not tested |
 
 ## Project structure
 
