@@ -14,6 +14,7 @@ My focus includes identity lifecycle management, security group administration, 
 | [Lab 02 — Security Group Management and Dynamic Membership Automation](https://github.com/Quintez1/entra-id-lab02-security-group-management) | Assigned and dynamic security groups, P2 licensing, automated membership changes, validation, and rollback | Membership lifecycle verified; application access not tested |
 | [Lab 03 — Administrative Units & Scoped RBAC](https://github.com/Quintez1/lab-03-entra-admin-units-rbac) | Administrative units, scoped delegation, least privilege, MFA validation, audit investigation, and RBAC troubleshooting | Delegation validated; contractor offboarding preserved |
 | [Lab 04 — Roles & Administrators](https://github.com/Quintez1/lab-04-entra-roles-emergency-access) | Emergency access, privileged access governance, least privilege, role remediation, and scoped RBAC troubleshooting | Two emergency accounts validated; excessive Global Administrator access removed; cross-scope password reset denied |
+| [Lab 05 — Enterprise Applications & SAML SSO](https://github.com/Quintez1/lab-05-entra-enterprise-apps-saml-sso) | Enterprise application integration, SAML 2.0 federation, application access governance, authentication troubleshooting, and sign-in log correlation | Entra authentication verified; unauthorized access denied (AADSTS50105); service provider session unresolved |
 
 ## Project structure
 
