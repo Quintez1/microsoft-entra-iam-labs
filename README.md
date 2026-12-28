@@ -4,7 +4,7 @@
 
 I use this repository to document my hands-on experience designing, implementing, administering, and troubleshooting identity and access management solutions in a dedicated Microsoft Entra ID lab tenant.
 
-My focus includes identity lifecycle management, security group administration, dynamic membership automation, role-based access control (RBAC), delegated administration, least privilege, identity governance, security troubleshooting, and operational validation.
+My focus includes identity lifecycle management, security group administration, dynamic membership automation, role-based access control (RBAC), delegated administration, least privilege, privileged access governance, enterprise application integration, SAML 2.0 single sign-on, application entitlement management, security troubleshooting, and operational validation.
 
 ## Labs
 
