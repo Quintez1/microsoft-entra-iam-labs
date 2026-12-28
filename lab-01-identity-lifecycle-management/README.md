@@ -2,8 +2,7 @@
 ## User Administration Fundamentals
 
 **Author:** Quintez Pearson  
-**Platform:** Microsoft Entra ID (Free learning tenant)  
-**Lab date:** December 22, 2026 (local time, Eastern)  
+**Platform:** Microsoft Entra ID (Free learning tenant)    
 **Status:** Guided exercise executed with documented changes; final contractor reactivation intentionally omitted.
 
 ## Objective
