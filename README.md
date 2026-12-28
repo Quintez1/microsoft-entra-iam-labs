@@ -26,12 +26,35 @@ My focus includes identity lifecycle management, security group administration, 
 - [Security findings](lab-01-identity-lifecycle-management/reports/security-findings.md)
 - [Scope and deviations](lab-01-identity-lifecycle-management/reports/deviations.md)
 
+## Project structure
+
+Each lab is maintained in a dedicated repository and includes relevant technical documentation, configuration evidence, and operational validation.
+
+Depending on the lab, documentation includes:
+
+- Implementation walkthroughs
+- Architecture and authentication flow diagrams
+- Sanitized configuration evidence
+- Security control validation and test results
+- Incident investigation and troubleshooting reports
+- Identity, access, application, and certificate registers
+- Access request and governance documentation
+- Security findings, limitations, and lessons learned
+
 ## Portfolio scope and responsible disclosure
 
-I configured and tested the identities in my lab tenant. I customized the user dataset, investigated provisioning failures, and made an intentional decision to leave the recovered contractor disabled. I distinguish those decisions from the guided administrative tasks in my lab report.
+I maintain a dedicated Microsoft Entra ID lab tenant to develop and demonstrate practical identity and access management skills across identity lifecycle management, access governance, privileged access, delegated administration, enterprise applications, and SAML federation.
 
-The screenshots in my repository show actual lab activity. They are cropped and/or irreversibly masked to protect sensitive information. Real administrative account identifiers, full UPNs, tenant domains, object and request IDs, employee ID fields and IP addresses are excluded or masked. Fictional test display names and synthetic register IDs are retained to connect the scenarios. No raw screenshots, password values, credential-bearing upload CSVs or tenant exports are included. My results reflect the state I observed on December 22, 2026, not a live tenant assessment.
+I document successful implementations, configuration deviations, troubleshooting investigations, security control validation, and unresolved issues. I distinguish verified outcomes from expected behavior, simulated governance workflows, and recommended improvements.
+
+Screenshots represent actual lab activity and are cropped or irreversibly masked to protect sensitive information. Administrative account identifiers, full UPNs, tenant domains, object identifiers, IP addresses, credentials, session information, and raw authentication tokens are excluded or redacted.
+
+Fictional test identities and synthetic operational register identifiers are retained to provide context. Results reflect the conditions observed during each individual lab and do not represent a live production security assessment.
 
 ## Repository use
 
-I maintain this as a technical documentation portfolio rather than deployable infrastructure or a runnable automation project. The lab README explains my workflow; the reports record results, evidence limits, and lessons learned.
+I maintain this repository as a centralized technical portfolio demonstrating my hands-on IAM engineering and operational capabilities rather than as deployable infrastructure.
+
+Each individual lab repository documents my implementation decisions, security validation, troubleshooting methodology, evidence limitations, and lessons learned.
+
+This portfolio is continuously expanded as I develop additional skills in enterprise identity security, authentication, authorization, and access governance.
