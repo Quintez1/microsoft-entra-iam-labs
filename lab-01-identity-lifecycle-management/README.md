@@ -1,4 +1,4 @@
-# Lab 1 — Identity Lifecycle Management
+# Lab 1: Identity Lifecycle Management
 ## User Administration Fundamentals
 
 **Author:** Quintez Pearson  
